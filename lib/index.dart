@@ -1,0 +1,49 @@
+// Export pages
+export '/pages/pag01_splash_art/pag01_splash_art_widget.dart'
+    show Pag01SplashArtWidget;
+export '/pages/pag12_adicionar_pagamentos/pag12_adicionar_pagamentos_widget.dart'
+    show Pag12AdicionarPagamentosWidget;
+export '/dashboard/pag13_pedidos/pag13_pedidos_widget.dart'
+    show Pag13PedidosWidget;
+export '/dashboard/pag13_dashboard/pag13_dashboard_widget.dart'
+    show Pag13DashboardWidget;
+export '/dashboard/pag13_login_dashboard/pag13_login_dashboard_widget.dart'
+    show Pag13LoginDashboardWidget;
+export '/dashboard/pag13_produtos/pag13_produtos_widget.dart'
+    show Pag13ProdutosWidget;
+export '/dashboard/pag13_papeis/pag13_papeis_widget.dart'
+    show Pag13PapeisWidget;
+export '/dashboard/pag13_colaboradores/pag13_colaboradores_widget.dart'
+    show Pag13ColaboradoresWidget;
+export '/pages/pag04_verificar/pag04_verificar_widget.dart'
+    show Pag04VerificarWidget;
+export '/pages/pag10_editar_dados/pag10_editar_dados_widget.dart'
+    show Pag10EditarDadosWidget;
+export '/pages/pag09_perfil/pag09_perfil_widget.dart' show Pag09PerfilWidget;
+export '/pages/pag17_pedido_confirmado/pag17_pedido_confirmado_widget.dart'
+    show Pag17PedidoConfirmadoWidget;
+export '/pages/pag03_cadastro_c_p_f/pag03_cadastro_c_p_f_widget.dart'
+    show Pag03CadastroCPFWidget;
+export '/pages/pag02_homepage/pag02_homepage_widget.dart'
+    show Pag02HomepageWidget;
+export '/pages/pag14_carrinho/pag14_carrinho_widget.dart'
+    show Pag14CarrinhoWidget;
+export '/pages/pag11_pagamentos/pag11_pagamentos_widget.dart'
+    show Pag11PagamentosWidget;
+export '/pages/pag16_pagamento_cartao/pag16_pagamento_cartao_widget.dart'
+    show Pag16PagamentoCartaoWidget;
+export '/pages/pag18_historico/pag18_historico_widget.dart'
+    show Pag18HistoricoWidget;
+export '/pages/pag20_redefinir_senha/pag20_redefinir_senha_widget.dart'
+    show Pag20RedefinirSenhaWidget;
+export '/pages/pag19_esqueci_senha/pag19_esqueci_senha_widget.dart'
+    show Pag19EsqueciSenhaWidget;
+export '/pages/pag08_novo_cadastro/pag08_novo_cadastro_widget.dart'
+    show Pag08NovoCadastroWidget;
+export '/pages/pag06_menu/pag06_menu_widget.dart' show Pag06MenuWidget;
+export '/pages/pag15_continuar_pagamento/pag15_continuar_pagamento_widget.dart'
+    show Pag15ContinuarPagamentoWidget;
+export '/pages/pag05_cadastro_c_e_p/pag05_cadastro_c_e_p_widget.dart'
+    show Pag05CadastroCEPWidget;
+export '/pages/pag21_enderecos/pag21_enderecos_widget.dart'
+    show Pag21EnderecosWidget;
